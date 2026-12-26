@@ -1,7 +1,9 @@
+/* eslint-disable react-hooks/set-state-in-effect */
 import React, { useContext, useEffect, useState } from "react";
 import { UserContext } from "../../context/UserContext";
 import { useNavigate } from "react-router-dom";
 import { SIDE_MENU_DATA, SIDE_MENU_USER_DATA } from "../../utils/data";
+import UserAvatar from "../UserAvatar";
 
 const SideMenu = ({ activeMenu }) => {
   const { user, clearUser } = useContext(UserContext);
@@ -34,7 +36,7 @@ const SideMenu = ({ activeMenu }) => {
     <div className="w-64 h-[calc(100vh-61px)] bg-white border-r border-gray-200/50 sticky top-15 z-20">
       <div className="flex flex-col items-center justify-center mb-7 pt-5">
         <div className="relative">
-          <img
+          <UserAvatar
             src={user?.profileImgUrl || ""}
             alt="Profile Image"
             className="w-20 h-20 bg-slate-400 rounded-full object-cover"

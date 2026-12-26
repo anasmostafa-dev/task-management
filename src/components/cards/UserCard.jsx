@@ -1,11 +1,12 @@
 import React from "react";
+import UserAvatar from "../UserAvatar";
 
 const UserCard = ({ userInfo }) => {
   return (
     <div className="user-card p-2">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <img
+          <UserAvatar
             src={userInfo?.profileImgUrl}
             alt="avatar"
             className="w-12 h-12 rounded-full border-2 border-white"

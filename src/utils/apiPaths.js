@@ -29,6 +29,6 @@ export const API_PATHS = {
     EXPORT_USERS: "/api/reports/exports/users",
   },
   IMAGE: {
-    UPLOAD_IMAGE: "api/auth/upload-image",
+    UPLOAD_IMAGE: "/api/auth/upload-image",
   },
 };

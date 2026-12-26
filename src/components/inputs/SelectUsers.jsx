@@ -4,6 +4,7 @@ import { API_PATHS } from "../../utils/apiPaths";
 import { LuUsers } from "react-icons/lu";
 import Modal from "../Modal";
 import AvtarGroup from "../AvtarGroup";
+import UserAvatar from "../UserAvatar";
 
 const SelectUsers = ({ selectedUsers, setSelectedUsers }) => {
   const [allUsers, setAllUsers] = useState([]);
@@ -76,7 +77,7 @@ const SelectUsers = ({ selectedUsers, setSelectedUsers }) => {
                 className="flex items-center gap-4 p-3 border-b border-gray-200"
                 key={idx}
               >
-                <img
+                <UserAvatar
                   src={user.profileImgUrl}
                   alt={user.name}
                   className="w-10 h-10 rounded-full"
